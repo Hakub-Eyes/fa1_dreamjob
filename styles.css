@@ -1,0 +1,10 @@
+.header{
+    background-color: blue;
+    color: white;
+}
+
+.nav{
+    border-width: 20px;
+    background-color:aqua;
+    border-style: solid;
+}
